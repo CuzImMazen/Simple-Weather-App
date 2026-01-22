@@ -1,16 +1,19 @@
-# weather
+# Simple Weather App
 
-A new Flutter project.
+A simple Flutter weather application that fetches weather data from the WeatherAPI and displays it in a clean and basic UI.
 
-## Getting Started
+This project was built during my early learning stage of Flutter, so the code is simple and easy to understand.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Search weather by city name
+- Displays:
+  - Temperature
+  - Weather condition
+  - City name
+  - Weather icon
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
